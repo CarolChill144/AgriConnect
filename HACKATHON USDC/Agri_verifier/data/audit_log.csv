@@ -1,0 +1,4 @@
+timestamp,action,subject_type,subject_id,details_json
+2025-11-05T15:05:58Z,refresh_queue,system,-,"{""remote"": false}"
+2025-11-05T15:05:58Z,set_status,farmer,Esther Mulenga,"{""new_status"": ""verified""}"
+2025-11-05T15:05:58Z,esg_save,farmer,Chimwemwe Phiri,"{""irrigation"": ""Drip"", ""water_eff"": ""High""}"

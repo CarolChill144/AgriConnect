@@ -1,0 +1,16 @@
+{
+  "name": "agriconnect-backend",
+  "version": "1.0.0",
+  "description": "**AgriConnect** is an AI-driven agri-fintech platform that connects farmers, investors, and verifiers through milestone-based USDC escrow payments and soil data verification.  \r This backend handles all **on-chain logic**, **escrow simulation**, and **micropayment routing** for the system.",
+  "main": "genkey.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ethers": "^6.15.0"
+  }
+}

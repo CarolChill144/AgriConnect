@@ -1,0 +1,8 @@
+gradio==4.44.0
+requests==2.32.3
+
+# --- Added dependencies for Carbon + ESG features ---
+reportlab==4.2.2      # For generating Carbon Snapshot and ESG Summary PDFs
+pandas==2.2.3         # For Excel (.xlsx) export in ESG Summary
+openpyxl==3.1.5       # For writing .xlsx files (used by pandas)
+

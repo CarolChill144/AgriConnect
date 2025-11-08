@@ -1,0 +1,29 @@
+name = "agriconnect-payments-worker"
+main = "workers/payments_worker.js"
+compatibility_date = "2025-11-04"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+
+MOCK_MODE = "true"
+CIRCLE_ENV   = "sandbox"
+AIMLAPI_BASE = "https://api.aimlapi.com"
+
+ARC_RPC_URL   = "https://5042002.rpc.thirdweb.com"
+ARC_CHAIN_ID  = 5042002
+ARC_EXPLORER  = "https://testnet.arcscan.app"
+ARC_GAS_TOKEN = "USDC"
+
+VERIFICATION_SECRET = "MOCK_VERIFIER_TOKEN"
+# (Optional safety for today; can remove later)
+WEBHOOK_SECRET = "MOCK_VERIFIER_TOKEN"
+VERIFIER_TOKEN = "MOCK_VERIFIER_TOKEN"
+
+ARC_USDC_ADDRESS         = "0x262D941e5924aFa97A531A488929020E36608E33"
+PLATFORM_WALLET_ADDRESS  = "0x81c41c5FfeeFf2C2e527d5b356a1d8680C7663E2"
+
+
+[[r2_buckets]]
+binding             = "PRIVATE_BUCKET"
+bucket_name         = "agriconnect-private-docs"
+preview_bucket_name = "agriconnect-private-docs"

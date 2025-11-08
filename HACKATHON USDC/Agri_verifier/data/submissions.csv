@@ -1,0 +1,7 @@
+role,name,contact,region,crops,profile_photo,farm_photo,id_doc,title_doc,consent_doc,status,created_at,notes
+farmer,Chimwemwe Phiri,2.60971E+11,Lusaka,"Irrigated vegetables, maize",public_chimwemwe.jpg,farm_chimwemwe.jpg,id_chimwemwe.pdf,title_chimwemwe.pdf,consent_chimwemwe.pdf,verified,30/10/2025,Verified by demo
+farmer,Esther Mulenga,2.60971E+11,North-Western,"Coffee, avocado, macadamia",public_esther.jpg,farm_esther.jpg,id_esther.pdf,title_esther.pdf,consent_esther.pdf,verified,30/10/2025,Verified by demo
+farmer,Kingston Banda,2.60972E+11,Southern,"Groundnuts, sorghum",public_kingston.jpg,farm_kingston.jpg,,,,pending,30/10/2025,Pending verifier visit
+farmer,Lwendo Women Coop,2.60973E+11,North-Western,"Cassava, mixed vegetables",public_lwendo.jpg,farm_lwendo.jpg,,,,pending,29/10/2025,Cooperative
+investor,GreenGrowth Capital,info@greengrowth.io,,,logo_greengrowth.png,,,,,registered,30/10/2025,"Impact investor, tickets USDC 2,500-5,000"
+investor,Zed Diaspora Angel,zed.angel@example.com,,,logo_zed.png,,,,,registered,30/10/2025,"Diaspora investor, tickets USDC 1,000-2,000"

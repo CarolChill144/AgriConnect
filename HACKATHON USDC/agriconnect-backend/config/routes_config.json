@@ -1,0 +1,38 @@
+﻿{
+  "version": "1.0",
+  "description": "AgriConnect backend route and pricing configuration",
+  "routes": {
+    "/api/payments/verify": {
+      "method": "POST",
+      "price": "0.00",
+      "currency": "USDC",
+      "network": "arc-testnet",
+      "pay_to": "0x81c41c5FfeeFf2C2e527d5b356a1d8680C7663E2",
+      "html": "<h3>✅ Verification Completed</h3><p>Escrow release initiated for approved farmers.</p>"
+    },
+    "/api/payments/escrow": {
+      "method": "POST",
+      "price": "0.00",
+      "currency": "USDC",
+      "network": "arc-testnet",
+      "pay_to": "0x81c41c5FfeeFf2C2e527d5b356a1d8680C7663E2",
+      "html": "<h3>✅ Escrow Locked</h3><p>Investor funds are locked until verification passes.</p>"
+    },
+    "/api/payments/content": {
+      "method": "GET",
+      "price": "0.005",
+      "currency": "USDC",
+      "network": "arc-testnet",
+      "pay_to": "0x81c41c5FfeeFf2C2e527d5b356a1d8680C7663E2",
+      "html": "<h3>🎓 Content Unlocked</h3><p>Thanks for the micro-support!</p>"
+    }
+  },
+  "timeouts": {
+    "default": 300,
+    "escrow_release": 600
+  },
+  "logging": {
+    "enabled": true,
+    "level": "info"
+  }
+}

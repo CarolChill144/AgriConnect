@@ -1,0 +1,2 @@
+farm_id,farm_area_ha,bulk_density_g_cm3,sampling_depth_cm,baseline_soc_pct,current_soc_pct,soc_stock_baseline_tC_per_ha,soc_stock_current_tC_per_ha,delta_soc_tC_per_ha,estimated_co2e_tonnes,tree_count,fuel_liters_per_year,soil_lab_report_path,carbon_notes,province
+F-2025-001,2.5,1.25,30,1.0,1.5,0.375,0.563,0.188,1.73,8,20,lab_F-2025-001.pdf,Demo carbon entry,Lusaka
